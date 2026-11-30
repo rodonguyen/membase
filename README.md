@@ -2,6 +2,11 @@
 
 **Agent memory on a temporal knowledge graph, with an LLM that decides what to look up next.**
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/membase-still.png">
+  <img alt="Line-art animation: an explorer follows a question through a memory graph. Search finds a person, expand_entity leads to a message, and expand_episode reveals a dated fact. Then a lightbulb shows there is enough evidence to answer." src="docs/images/membase.gif" width="800">
+</picture>
+
 Most memory systems search once and answer from whatever comes back. MemBase lets the model search again, follow entities, facts, and source messages through the graph, and stop when it has enough evidence. It also has a one-shot mode that uses the same graph, model, and answer step, so the effect of the extra retrieval can be measured directly.
 
 > **Research question:** On the same knowledge graph, does letting an agent retrieve iteratively improve answers over a single search, and at what cost?
