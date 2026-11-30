@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 384" width="800" height="384" role="img" aria-labelledby="t d" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<title id="t">LoCoMo judge accuracy by memory system</title>
+<desc id="d">MemCog 92.66; APEX-MEM (GPT-4o) 86.75; MemBase, ReAct 78.25; MemBase, one-shot 76.10; Zep, updated run 75.14; Mem0g 68.44; Mem0 66.88; Zep, run by Mem0 65.99; A-Mem, run by Mem0 48.38</desc>
+<rect width="800" height="384" rx="8" fill="#191919"/>
+<text x="24" y="34" font-size="18" font-weight="600" fill="#efefef">LoCoMo judge accuracy (J, %)</text>
+<text x="24" y="57" font-size="13" fill="#9c9c9c">MemBase in blue. Other scores are published results; setups differ.</text>
+<text x="193" y="96" text-anchor="end" font-size="13" fill="#efefef">MemCog</text>
+<path d="M205 82h459.3q4 0 4 4v10q0 4 -4 4H205z" fill="#666666"><title>MemCog: 92.66</title></path>
+<text x="676.3" y="96" font-size="13" fill="#efefef">92.66</text>
+<text x="193" y="128" text-anchor="end" font-size="13" fill="#efefef">APEX-MEM (GPT-4o)</text>
+<path d="M205 114h429.8q4 0 4 4v10q0 4 -4 4H205z" fill="#666666"><title>APEX-MEM (GPT-4o): 86.75</title></path>
+<text x="646.8" y="128" font-size="13" fill="#efefef">86.75</text>
+<text x="193" y="160" text-anchor="end" font-size="13" font-weight="600" fill="#efefef">MemBase, ReAct</text>
+<path d="M205 146h387.2q4 0 4 4v10q0 4 -4 4H205z" fill="#338ced"><title>MemBase, ReAct: 78.25</title></path>
+<text x="604.2" y="160" font-size="13" font-weight="600" fill="#efefef">78.25</text>
+<text x="193" y="192" text-anchor="end" font-size="13" font-weight="600" fill="#efefef">MemBase, one-shot</text>
+<path d="M205 178h376.5q4 0 4 4v10q0 4 -4 4H205z" fill="#338ced"><title>MemBase, one-shot: 76.10</title></path>
+<text x="593.5" y="192" font-size="13" font-weight="600" fill="#efefef">76.10</text>
+<text x="193" y="224" text-anchor="end" font-size="13" fill="#efefef">Zep, updated run</text>
+<path d="M205 210h371.7q4 0 4 4v10q0 4 -4 4H205z" fill="#666666"><title>Zep, updated run: 75.14</title></path>
+<text x="588.7" y="224" font-size="13" fill="#efefef">75.14</text>
+<text x="193" y="256" text-anchor="end" font-size="13" fill="#efefef">Mem0g</text>
+<path d="M205 242h338.2q4 0 4 4v10q0 4 -4 4H205z" fill="#666666"><title>Mem0g: 68.44</title></path>
+<text x="555.2" y="256" font-size="13" fill="#efefef">68.44</text>
+<text x="193" y="288" text-anchor="end" font-size="13" fill="#efefef">Mem0</text>
+<path d="M205 274h330.4q4 0 4 4v10q0 4 -4 4H205z" fill="#666666"><title>Mem0: 66.88</title></path>
+<text x="547.4" y="288" font-size="13" fill="#efefef">66.88</text>
+<text x="193" y="320" text-anchor="end" font-size="13" fill="#efefef">Zep, run by Mem0</text>
+<path d="M205 306h325.9q4 0 4 4v10q0 4 -4 4H205z" fill="#666666"><title>Zep, run by Mem0: 65.99</title></path>
+<text x="543.0" y="320" font-size="13" fill="#efefef">65.99</text>
+<text x="193" y="352" text-anchor="end" font-size="13" fill="#efefef">A-Mem, run by Mem0</text>
+<path d="M205 338h237.9q4 0 4 4v10q0 4 -4 4H205z" fill="#666666"><title>A-Mem, run by Mem0: 48.38</title></path>
+<text x="454.9" y="352" font-size="13" fill="#efefef">48.38</text>
+<path d="M205 76V366" stroke="#444444"/></svg>
